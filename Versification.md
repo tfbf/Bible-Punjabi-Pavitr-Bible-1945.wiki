@@ -7,3 +7,5 @@ Total number of verses in the Punjabi Bible is 31104 but the KJV has only 31102.
 This shouldn't be a problem, unless you use the text in a software that expects a strict KJV versification. In such cases see if there is a way of specifying an alternate versification system in your tool.
 
 Eg: The OSIS2MOD tool, include -v NRSV as an option when using osis2mod to make the SWORD module.
+
+_DH_
