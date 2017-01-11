@@ -8,3 +8,5 @@
 * Regular text editors. Since USFM is a text based markup, you can use any text editors like [Notepad++](https://notepad-plus-plus.org/) or [BabelPad](http://www.babelstone.co.uk/Software/BabelPad.html). David Haslam has developed a [USFM Syntax Highlighter](https://github.com/DavidHaslam/USFM) for Notepad++.
 
 * Find out more about text editor for scripture on [Crosswire Wiki](https://crosswire.org/wiki/DevTools:Text_Editors)
+
+_DH_
